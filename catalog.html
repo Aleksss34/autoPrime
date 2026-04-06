@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Catalog</title>
+</head>
+<body>
+   
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <h1>Каталог</h1>
+
+    <div class="filter-buttons">
+        <button onclick="filterProducts('all')">Все машины</button>
+        <button onclick="filterProducts('sedan')">Седаны</button>
+        <button onclick="filterProducts('hatchback')">Хэтчбеки</button>
+    </div>
+    <br>
+    <div class="product" data-name="Ford Mondeo" data-price="1500000" data-category="sedan">
+    <img src="img/fordmondeo4.webp" alt="ford mondeo" width="250" >
+    <br>
+    <a href="fordmondeo4.html">Ford Mondeo</a>
+    <p>Цена: 1 500 000 рублей</p>
+    <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+    <br>
+    <div class="product" data-name="Daewoo Nexia" data-price="500000" data-category="hatchback" >
+        <img src="img/daewoonexia.webp" alt="daewoo nexia" width="250" >
+        <br>
+        <a href="daewoonexia.html">Daewoo Nexia</a>
+        <p>Цена: 500 000 рублей</p>
+    <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+    
+    <h3>Корзина</h3>
+    <ul id="cart-items"></ul> 
+    <p id="total-price">Итого: 0</p>
+    <div class="cart-controls">
+    
+        <button id="checkout-btn">Оплатить заказ</button>
+        <button id="clear-cart-btn">Очистить корзину</button>
+    </div>
+    <hr>
+    <footer>
+        <p>&copy; 2026 AutoPrime. Все права защищены.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

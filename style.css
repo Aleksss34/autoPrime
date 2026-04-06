@@ -1,0 +1,51 @@
+body {
+    background-color: #E2E8F0;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li a {
+    color: #1E293B;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+h2, h3 {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: #C0C0C0;
+}
+
+.short-description {
+    color: #475569;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.full-description {
+    color: #7D7A7A;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+.specs-list {
+    color: #1E40AF;;
+    font-family: Verdana, sans-serif;
+    
+}
+.specs-list li {
+    
+    list-style-image: url('img/icon.png');
+    background-size: 5px 5px;
+   
+     
+    
+    
+}
